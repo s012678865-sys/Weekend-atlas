@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next long weekend with Weekend Atlas, a thoughtful guide to memorable short escapes.">
+  <title>Weekend Atlas — Find your next escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="#home" aria-label="Weekend Atlas home"><span class="brand-mark"><i class="bi bi-compass-fill"></i></span> weekend<span>atlas</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+          <li class="nav-item"><a class="nav-link" href="#escapes">Explore escapes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#how-it-works">The good-to-go guide</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-save" href="#saved"><i class="bi bi-heart me-1"></i> Saved <span id="savedCount" class="saved-count">0</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=85" alt="A quiet alpine lake beneath the mountains at sunset">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow"><span></span> A little further from the everyday</p>
+        <h1>Good weekends<br>start <em>somewhere.</em></h1>
+        <p class="hero-copy">Small trips, big exhale. Find a place worth taking the long way for.</p>
+        <a class="btn hero-button" href="#escapes">Find your next escape <i class="bi bi-arrow-down-right"></i></a>
+      </div>
+      <div class="hero-note"><span>01 / 04</span><span class="note-rule"></span><span>THE DOLOMITES, ITALY</span></div>
+      <div class="hero-stamp"><i class="bi bi-sun"></i><span>MAKE ROOM<br>FOR OUTSIDE</span></div>
+    </section>
+
+    <section class="escape-section" id="escapes">
+      <div class="container">
+        <div class="section-heading row align-items-end gy-3">
+          <div class="col-lg-7">
+            <p class="eyebrow"><span></span> The shortlist</p>
+            <h2>Out of office.<br><em>Into somewhere.</em></h2>
+          </div>
+          <div class="col-lg-5 section-intro">A handful of places that make two days feel like a whole new chapter.</div>
+        </div>
+
+        <div class="discovery-bar" role="search">
+          <label class="search-field"><i class="bi bi-search" aria-hidden="true"></i><span class="visually-hidden">Search destinations</span><input id="destinationSearch" type="search" placeholder="Try ‘coast’ or ‘mountains’" autocomplete="off"></label>
+          <span class="search-divider" aria-hidden="true"></span>
+          <label class="visually-hidden" for="regionFilter">Filter by landscape</label>
+          <select id="regionFilter" class="region-select" aria-label="Filter by landscape">
+            <option value="all">Every kind of elsewhere</option>
+            <option value="coast">By the water</option>
+            <option value="mountains">Up in the mountains</option>
+            <option value="city">A change of streets</option>
+            <option value="countryside">Out in the country</option>
+          </select>
+          <button class="search-button" id="clearFilters" type="button" aria-label="Clear search filters" title="Clear filters"><i class="bi bi-arrow-counterclockwise"></i></button>
+        </div>
+
+        <div class="results-line"><span id="resultsCount" aria-live="polite">6 escapes to get lost in</span><span class="results-caption">PICKED FOR THE TWO-DAY RESET</span></div>
+        <div class="row g-4 escape-grid" id="escapeGrid">
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="mountains" data-search="dolomites italy mountains hiking alpine lake cabin">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Snowy mountain peak under a clear night sky" loading="lazy"><span class="image-label">THE HIGH TRAIL</span><button class="save-button" aria-label="Save The Dolomites" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>ITALY · MOUNTAINS</span><span><i class="bi bi-clock"></i> 2–3 days</span></div><h3>The Dolomites</h3><p>Alpine air, long lunches, and a trail that ends at the clouds.</p><a href="https://www.google.com/maps/search/?api=1&query=Dolomites+Italy" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="coast" data-search="amalfi coast italy sea coastal villages beach swim lemon">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80" alt="Colorful coastal buildings overlooking the Mediterranean" loading="lazy"><span class="image-label">THE SALT-AIR ROUTE</span><button class="save-button" aria-label="Save the Amalfi Coast" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>ITALY · COAST</span><span><i class="bi bi-clock"></i> 2–3 days</span></div><h3>The Amalfi Coast</h3><p>Take the slow road between lemon groves and the deep blue.</p><a href="https://www.google.com/maps/search/?api=1&query=Amalfi+Coast+Italy" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="city" data-search="lisbon portugal city streets food tram tiles culture">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=900&q=80" alt="Lisbon rooftops with the Tagus river beyond" loading="lazy"><span class="image-label">THE SIDE-STREET STAY</span><button class="save-button" aria-label="Save Lisbon" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>PORTUGAL · CITY</span><span><i class="bi bi-clock"></i> 2 days</span></div><h3>Lisbon, unhurried</h3><p>Tile-lined streets, one more pastel de nata, no plans at all.</p><a href="https://www.google.com/maps/search/?api=1&query=Lisbon+Portugal" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="countryside" data-search="cotswolds england countryside villages gardens rolling hills">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=900&q=80" alt="A deer standing in a green meadow" loading="lazy"><span class="image-label">THE COUNTRY LANE</span><button class="save-button" aria-label="Save the Cotswolds" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>ENGLAND · COUNTRYSIDE</span><span><i class="bi bi-clock"></i> 2 days</span></div><h3>The Cotswolds</h3><p>Stone villages, green hills, and absolutely nowhere to be.</p><a href="https://www.google.com/maps/search/?api=1&query=Cotswolds+England" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="coast" data-search="big sur california coast ocean pacific cliffs forest road trip">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Sunlight breaking through a quiet redwood forest" loading="lazy"><span class="image-label">THE EDGE OF THE MAP</span><button class="save-button" aria-label="Save Big Sur" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>CALIFORNIA · COAST</span><span><i class="bi bi-clock"></i> 2–3 days</span></div><h3>Big Sur, slowly</h3><p>Redwoods, crashing waves, and the scenic route every time.</p><a href="https://www.google.com/maps/search/?api=1&query=Big+Sur+California" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+          <div class="col-sm-6 col-lg-4 escape-item" data-region="mountains" data-search="banff canada mountains lake forest canoe hiking">
+            <article class="escape-card"><div class="card-image-wrap"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Turquoise alpine lake surrounded by mountain peaks" loading="lazy"><span class="image-label">THE BLUE HOUR</span><button class="save-button" aria-label="Save Banff" aria-pressed="false"><i class="bi bi-heart"></i></button></div><div class="card-copy"><div class="card-topline"><span>CANADA · MOUNTAINS</span><span><i class="bi bi-clock"></i> 3 days</span></div><h3>Banff, beyond the lake</h3><p>Still water at sunrise, pine-scented trails, and a camera roll full of blue.</p><a href="https://www.google.com/maps/search/?api=1&query=Banff+Canada" target="_blank" rel="noopener noreferrer" class="card-link">Take a closer look <i class="bi bi-arrow-up-right"></i></a></div></article>
+          </div>
+        </div>
+        <div class="empty-state" id="emptyState" hidden><i class="bi bi-map"></i><p>No escapes on that map yet.</p><button id="emptyClear" type="button">Clear your search</button></div>
+      </div>
+    </section>
+
+    <section class="guide-section" id="how-it-works">
+      <div class="container guide-inner">
+        <div><p class="eyebrow"><span></span> A note from the road</p><h2>Less planning.<br><em>More being there.</em></h2></div>
+        <p class="guide-copy">The best weekend away doesn't need a minute-by-minute itinerary. Pick a place, leave a little room around the edges, and see what finds you.</p>
+        <a href="#escapes" class="guide-link">Find a place to start <i class="bi bi-arrow-right"></i></a>
+        <span class="guide-number">02<span>/</span>04</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="saved"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3"><a class="footer-brand" href="#home">weekend<span>atlas</span></a><p>Made for the days between everything else.</p><a href="#home" class="back-top">Back to the beginning <i class="bi bi-arrow-up-right"></i></a></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
